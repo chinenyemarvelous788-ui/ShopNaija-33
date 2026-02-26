@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Dancing+Script:wght@400..700&family=Playpen+Sans:wght@100..800&family=Titan+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+     
+     <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>   -->
+</head>
+<body>
+  <script>
+    AOS.init();
+    
+        const hour=23;
+        const minutes= 11;
+        const seconds=11;
+        const durationMs= (hour*60*60*1000)+ (minutes*60*1000)+ (seconds*1000);
+        const endTime= Date.now()+durationMs;
+        function UpdateTimer(){
+            const now = Date.now();
+            const remainingMs= endTime-now
+            if (remainingMs<= 0){
+                clearInterval(timerInterval); //stops the timer
+                document.getElementById("timer").innerHTML="promo ended"
+                return;
+            }
+
+        
+        const remainingHours= Math.floor(remainingMs/(60*60*1000))
+        const remainingMinutes= Math.floor((remainingMs%(60*1000))/(60*1000))
+        const remainingSeconds= Math.floor((remainingMs%(60*1000))/1000)
+        formattedHours=String(remainingHours).padStart(2,'0')
+        formattedMinutes=String(remainingMinutes).padStart(2,'0')
+        formattedSeconds=String(remainingSeconds).padStart(2,'0')
+
+        document.getElementById('timer').innerHTML=`Time Left ${formattedHours} hours: ${formattedMinutes} mins: ${formattedSeconds} `;
+        }
+        const timerInterval=setInterval(UpdateTimer, 1000)
+
+        UpdateTimer();
+
+  </script>
+    <div class="navbar">
+      <div class="bar"  >
+        <i class="fa-solid fa-bars" id="bar"></i></p>
+            <div class="dropdown" data-aos="fade-down">
+        <a href="appliances.html" class="item">Appliances</a> 
+        <a href="Phones.html" class="item">Phones & Accessories</a> 
+        <a href="health.html" class="item">Health & Beauty</a>
+        <a href="#" class="item">Home & Office</a>
+        <a href="#" class="item">Electronics</a>
+        <a href="#" class="item">Fashion</a>
+        <a href="#" class="item">Supermarket</a>
+        <a href="#" class="item">Computing</a>
+        <a href="#" class="item">Baby Products</a>
+        <a href="#" class="item">Gaming</a>
+        <a href="#" class="item">Musical Instruments</a>
+        <a href="#" class="item">Other categories</a>
+      </div>
+      </div>
+    
+
+
+<!--   
+     <div class="menu">
+      ☰ 
+      <div class="dropdown">
+        <a href="#">Appliances</a>
+        <a href="#">Phones & Tablets</a>
+        <a href="#">Health & Beauty</a>
+        <a href="#">Home & Office</a>
+        <a href="#">Electronics</a>
+        <a href="#">Fashion</a>
+        <a href="#">Supermarket</a>
+        <a href="#">Computing</a>
+        <a href="#">Baby Products</a>
+        <a href="#">Gaming</a>
+        <a href="#">Musical Instruments</a>
+        <a href="#">Other categories</a>
+      </div>
+    </div>  -->
+
+
+     <h2>Sh<i class="fa-solid fa-star" id="star"></i>p Naija</h2>
+  
+
+     <input type="text" placeholder="  Search Products and Categories" class="search">
+     <button class="search-button">Search</button>
+        <!-- <img src="Images/bdf23db8-8913-4679-afbd-b2e0eea2626b (2).png" alt="this is an image" style="height: 60px; width: 60px;"> -->
+        <ul>
+            <li><a href="SIgnuppage.html">Account  <i class="fa-regular fa-user"></i></a></li>
+          
+            <li><a href="">Help  <i class="fa-solid fa-question"></i></a></li>
+            
+            <li><a href="">Cart  <i class="fa-solid fa-cart-arrow-down"></i></a></li>
+    
+        </ul>
+    </div>
+    <br>
+    <!-- <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true" style="justify-self: center; width: 800px;">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Images/712x384 (1).jpg" class="d-block w-100" alt="..." >
+    </div>
+    <div class="carousel-item">
+      <img src="Images/712x384.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Images/Artboard1 (2).jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Images/Artboard1 (1).jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Images/Untitled-2.gif" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div> -->
+
+
+  <div class="carousel">
+    <div class="carousel-track">
+      <img src="Images/ChatGPT Image Feb 11, 2026, 08_36_00 PM.png" />
+      <img src="Images/712x384.png" />
+      <img src="Images/192482d0-f243-42fa-a71f-50c5bcd58925.png" />
+      <img src="Images/7e4503ba-b567-4f96-a182-6f1f5b14fb98.png" />
+      <img src="Images/Artboard.jpg" />
+      <img src="Images/DesktopHomepageSlider_712x384_trndyshoe.jpg" />
+      <img src="Images/Top TV deals at Shop Naija.png" />
+      <img src="Images/Artboard1 (2).jpg" />
+      <img src="Images/090e34dd-9da2-46bd-b1f7-51f0a6322646.png" />
+    </div>
+
+    <div class="dots"></div>
+  </div>
+ <!-- <div class="flashsale">
+<div class="flashsaleheader">
+ <h2>Flash Sale</h2>
+ <div id="timer" class="timer">Loading.....</div>
+ </div> -->
+<!--  
+  <div class="flash-products"  >
+    <div class="card"data-aos="fade-right" data-aos-delay="700">
+      <span class="badge">-55%</span>
+      <a href=""><img src="Images/1 (4).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">24 PCS Bobby pins</p>
+        <p class="price">₦ 499<span>₦ 3,000</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="600">
+      <span class="badge">-46%</span>
+      <a href=""><img src="Images/1.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">ARHANORY Stainless Steel Bracelet</p>
+        <p class="price">₦ 3,904 <span>₦ 7,271</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="500">
+      <span class="badge">-51%</span>
+      <a href=""><img src="Images/1 (1).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Women Handbags Crossbody</p>
+        <p class="price">₦ 7,986 <span>₦ 16,211</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="400">
+      <span class="badge">-53%</span>
+      <a href=""><img src="Images/1 (2).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">PU Leather Men's Wallet</p>
+        <p class="price">₦ 5,215 <span>₦ 11,175</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="300">
+      <span class="badge"></span> -->
+      <!-- <a href=""><img src="Images/1 (3).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Yellow Unisex Retro wash</p>
+        <p class="price">₦ 5,000 <span></span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="200">
+      <span class="badge">-53%</span>
+      <a href=""><img src="Images/1 (5).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Men Retro square polariz</p>
+        <p class="price">₦ 5,000 <span> ₦ 10,000</span></p>
+      </div>
+    </div>
+
+ </div> --> 
+
+<div class="category-section">
+  <div class="category-deals">
+    <div class="category-card">
+      <img src="Images/phones.png" alt="">
+      <div class="category-cardbody">
+         <p>Phones</p> 
+        </div>
+    </div>
+  
+  
+    <div class="category-card">
+      <img src="Images/appliances.png" alt="">
+      <div class="category-cardbody">
+         <p>Appliances</p>
+        </div>
+    </div>
+  
+
+    <div class="category-card">`
+      <img src="Images/fashion.png" alt="">
+      <div class="category-cardbody">
+         <p>Fashion</p>
+        </div>
+    </div>
+
+  
+    <div class="category-card">
+      <img src="Images/television.png" alt="">
+      <div class="category-cardbody">
+         <p>TV & Audio</p>
+        </div>
+    </div>
+  
+ 
+    <div class="category-card">
+      <img src="Images/beauty.png" alt="">
+      <div class="category-cardbody">
+         <p>Beauty Must Have</p>
+        </div>
+    </div>
+  
+  
+    <div class="category-card">
+      <img src="Images/Free-Transform.gif"alt="">
+      <div class="category-cardbody">
+         <p>Buy now pay small small</p>
+        </div>
+    </div>
+  
+  
+    <div class="category-card">
+      <img src="Images/automoobile.png" alt="">
+      <div class="category-cardbody">
+         <p>Automobile Deals</p>
+        </div>
+    </div>
+  
+  
+    <div class="category-card">
+      <img src="Images/generators.png" alt="">
+      <div class="category-cardbody">
+         <p>Generators and Inverters</p>
+        </div>
+    </div>
+ 
+  
+    <div class="category-card">
+      <img src="Images/computing.png" alt="">
+      <div class="category-cardbody">
+         <p>Computing</p>
+        </div>
+    </div>
+
+
+    <div class="category-card">
+      <img src="Images/home-deals.png" alt="">
+      <div class="category-cardbody">
+         <p>Home And office</p>
+        </div>
+    </div>
+ 
+  
+    <div class="category-card">
+      <img src="Images/sneakers.png" alt="">
+      <div class="category-cardbody">
+         <p>Sneakers</p>
+        </div>
+    </div>
+  
+  
+    <div class="category-card">
+      <img src="Images/mobile-acc.png" alt="">
+      <div class="category-cardbody">
+         <p>Mobile Accessories</p>
+        </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section" >
+  <div class="shop-header" data-aos="fade-up">
+    <h2>Fashion Accessories <i class="fa-solid fa-shirt"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products"  >
+    <div class="card"data-aos="fade-right" data-aos-delay="700">
+      <span class="badge">-55%</span>
+      <a href=""><img src="Images/1 (4).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">24 PCS Bobby pins</p>
+        <p class="price">₦ 499<span>₦ 3,000</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="600">
+      <span class="badge">-46%</span>
+      <a href=""><img src="Images/1.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">ARHANORY Stainless Steel Bracelet</p>
+        <p class="price">₦ 3,904 <span>₦ 7,271</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="500">
+      <span class="badge">-51%</span>
+      <a href=""><img src="Images/1 (1).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Women Handbags Crossbody</p>
+        <p class="price">₦ 7,986 <span>₦ 16,211</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="400">
+      <span class="badge">-53%</span>
+      <a href=""><img src="Images/1 (2).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">PU Leather Men's Wallet</p>
+        <p class="price">₦ 5,215 <span>₦ 11,175</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="300">
+      <!-- <span class="badge"></span> -->
+      <a href=""><img src="Images/1 (3).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Yellow Unisex Retro wash</p>
+        <p class="price">₦ 5,000 <span></span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="200">
+      <span class="badge">-53%</span>
+      <a href=""><img src="Images/1 (5).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Men Retro square polariz</p>
+        <p class="price">₦ 5,000 <span> ₦ 10,000</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2>Tech Accessories <i class="fa-solid fa-laptop"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+    <div class="card"  data-aos="fade-left" data-aos-delay="200">
+      <span class="badge">-20%</span>
+      <a href=""><img src="Images/1 (9).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Power Bank</p>
+        <p class="price">₦ 15,990<span>₦ 20,000</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-left" data-aos-delay="300">
+      <span class="badge">-46%</span>
+      <a href=""><img src="Images/1 (11).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Laptop Stand</p>
+        <p class="price">₦ 3,904 <span>₦ 7,271</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-left" data-aos-delay="400">
+      <span class="badge">-37%</span>
+      <a href=""><img src="Images/1 (10).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Headset</p>
+        <p class="price">₦ 5,990<span>₦ 9,500</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-left" data-aos-delay="500">
+      <span class="badge">-58%</span>
+      <a href=""><img src="Images/1 (12).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Phyli 50W Iphone typ..</p>
+        <p class="price">₦4,310 <span>₦ 10,000</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="600">
+      <span class="badge">-70%</span>
+      <a href=""><img src="Images/1 (8).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Iphone 12 promax Screen</p>
+        <p class="price">₦ 1,500 <span>₦5,000</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="700">
+      <!-- <span class="badge">-53%</span> -->
+     <a href=""> <img src="Images/1 (6).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Realme  Note 50 TPU Cas..</p>
+        <p class="price">₦ 3,500 <span> </span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2>Car Accessories <i class="fa-solid fa-car"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products"  >
+    <div class="card" data-aos="fade-right" data-aos-delay="200">
+      <!-- <span class="badge">-55%</span> -->
+      <a href=""><img src="Images/1 (17).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Fabric Seat</p>
+        <p class="price">₦ 30,000<span></span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="300">
+      <span class="badge">-41%</span>
+      <a href=""><img src="Images/1 (16).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Thick Arm Rest Pad</p>
+        <p class="price">₦ 11,200 <span>₦ 19,072</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="400">
+      <span class="badge">-60%</span>
+      <a href=""><img src="Images/1 (18).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Adigoes USB c Bluetooth</p>
+        <p class="price">₦ 10,192 <span>₦ 25,472</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-right" data-aos-delay="500">
+      <!-- <span class="badge">-53%</span> -->
+     <a href=""> <img src="Images/1 (15).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Grandy Air freshner</p>
+        <p class="price">₦ 5,000 <span></span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="600">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/1 (13).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (14).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section" >
+  <div class="shop-header" data-aos="fade-up">
+    <h2>Limited Stock deals | Upto 50% Off</i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products-limited" >
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
+      <span class="badge">-2%</span>
+      <a href=""><img src="Images/1 (24).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">XIAOMI REDMI A5 4GB RAM</p>
+        <p class="price">₦ 128,468<span>131,200</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <span class="badge">-41%</span>
+      <a href=""><img src="Images/1 (30).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Thick Arm Rest Pad</p>
+        <p class="price">₦ 11,200 <span>₦ 19,072</span></p>
+      </div>
+    </div> 
+
+    <div class="card" data-aos="fade-up" data-aos-delay="400">
+      <span class="badge">-60%</span>
+      <a href=""><img src="Images/1 (33).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Adigoes USB c Bluetooth</p>
+        <p class="price">₦ 10,192 <span>₦ 25,472</span></p>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="500">
+      <!-- <span class="badge">-53%</span> -->
+     <a href=""> <img src="Images/1 (28).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Grandy Air freshner</p>
+        <p class="price">₦ 5,000 <span></span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="600">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/1 (38).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (27).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (40).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (35).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (26).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (39).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (34).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (25).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="beautyimages/1 (37).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="beautyimages/1 (38).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>4
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (29).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (68).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (69).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-up" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (70).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up" >
+    <h2> The Fitness Lover <i class="fa-solid fa-dumbbell"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+    <div class="card" data-aos="fade-left" data-aos-delay="200">
+      <span class="badge">-15%</span>
+      <a href=""><img src="Images/20kg dumbell.jpg" alt=""></a>
+      <div class="card-body"> 
+        <p class="name">20kg dumbell</p>
+        <p class="price">₦ 40,000<span>56,000</span></p>
+      </div>
+    </div>
+
+    <div class="card"  data-aos="fade-left" data-aos-delay="300">
+      <span class="badge">-3%</span>
+      <a href=""><img src="Images/halfcut.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Gym Top-Cut</p>
+        <p class="price">₦ 7,200 <span>₦ 10,072</span></p>
+      </div>
+    </div>
+
+    <div class="card"  data-aos="fade-left" data-aos-delay="400">
+      <!-- <span class="badge">-60%</span> -->
+      <a href=""><img src="Images/smasher.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name"> Fruit Mixer</p>
+        <p class="price">₦ 30,192 <span></span></p>
+      </div>
+    </div>
+
+    <div class="card"  data-aos="fade-left" data-aos-delay="500">
+      <span class="badge">-6%</span>
+     <a href=""> <img src="Images/finger gloves.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Finger gloves</p>
+        <p class="price">₦ 7,000 <span> 13,000</span></p>
+      </div>
+    </div>
+
+       <div class="card"  data-aos="fade-left" data-aos-delay="600">
+      <span class="badge">-2%</span>
+      <a href=""><img src="Images/measuring cups.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Mearsuring Cups</p>
+        <p class="price">₦ 3,520 <span>₦5,159</span></p>
+      </div>
+    </div>
+
+       <div class="card"  data-aos="fade-left" data-aos-delay="700">
+      <span class="badge">-4%</span>
+     <a href=""> <img src="Images/Itel ear pods.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Itel Buds Neo 3</p>
+        <p class="price">₦ 15,421 <span> ₦ 20,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-left" data-aos-delay="800">
+      <span class="badge">-13%</span>
+     <a href=""> <img src="Images/mini misker.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Mini Misker</p>
+        <p class="price">₦ 33,421 <span> ₦ 47,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-left" data-aos-delay="900">
+      <span class="badge">-3%</span>
+     <a href=""> <img src="Images/high waist.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Gym Pants</p>
+        <p class="price">₦ 4,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  
+    
+       <div class="card"  data-aos="fade-left" data-aos-delay="1100">
+      <span class="badge">-5%</span>
+     <a href=""> <img src="Images/men fitness set.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Men fitsness Set</p>
+        <p class="price">₦ 10,421 <span> ₦ 17,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-left" data-aos-delay="1200">
+      <span class="badge">-20%</span>
+     <a href=""> <img src="Images/stawlberry.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Weighing scale</p>
+        <p class="price">₦ 33,421 <span> ₦ 47,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-left" data-aos-delay="1300">
+      <span class="badge">-5%</span>
+     <a href=""> <img src="Images/rollmax.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Roll Max</p>
+        <p class="price">₦ 50,000 <span> ₦ 57,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up"  data-aos="fade-up" >
+    <h2> Phone Deals <i class="fa-solid fa-mobile"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+    <div class="cardphone" data-aos="fade-right" data-aos-delay="200">
+      <span class="badge-phone">-8%</span>
+      <a href=""><img src="Images/Tecno Pop 10.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Tecno POP 10 3GB RAM</p>
+        <p class="price">₦113,000<span>123,000</span></p>
+      </div>
+    </div>
+
+    <div class="cardphone" data-aos="fade-right" data-aos-delay="300">
+      <span class="badge-phone">-2%</span>
+      <a href=""><img src="Images/Redmi A5.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">XIAOMI REDMI A5</p>
+        <p class="price">₦128,000 <span>₦ 131,172</span></p>
+      </div>
+    </div>
+
+    <div class="cardphone" data-aos="fade-right" data-aos-delay="400">
+      <span class="badge-phone">-5%</span>
+      <a href=""><img src="Images/redmi 15c.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">XIAOMI REDMI 15C</p>
+        <p class="price">₦153,206 <span>₦ 160,866</span></p>
+      </div>
+    </div>
+
+    <div class="cardphone" data-aos="fade-right" data-aos-delay="500">
+      <span class="badge-phone">-18%</span>
+     <a href=""> <img src="Images/Samsung galaxy a26.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Samsung Galaxy A26 5G</p>
+        <p class="price">₦318,500 <span>₦ 387,866</span></p>
+      </div>
+    </div>
+
+       <div class="cardphone" data-aos="fade-right" data-aos-delay="600">
+      <span class="badge-phone">-11%</span>
+      <a href=""><img src="Images/samsung galaxy a06.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Samsung Galaxy A06</p>
+        <p class="price">₦125,520 <span>₦135,159</span></p>
+      </div>
+    </div>
+
+       <div class="cardphone" data-aos="fade-right" data-aos-delay="700">
+      <span class="badge-phone">-7%</span>
+     <a href=""> <img src="Images/Poco C71.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Poco C71</p>
+        <p class="price">₦99,421 <span> ₦ 107,495</span></p>
+      </div>
+    </div>
+       <div class="cardphone"data-aos="fade-right" data-aos-delay="800">
+      <span class="badge-phone">-25%</span>
+     <a href=""> <img src="Images/infinix hot 60i.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Infinix hot 60i</p>
+        <p class="price">₦158,000 <span> ₦ 212,495</span></p>
+      </div>
+    </div>
+       <div class="cardphone" data-aos="fade-right" data-aos-delay="900">
+      <span class="badge-phone">-5%</span>
+     <a href=""> <img src="Images/poco c85.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Poco c85</p>
+        <p class="price">₦174,421 <span> ₦ 182,495</span></p>
+      </div>
+    </div>
+       <div class="cardphone" data-aos="fade-right" data-aos-delay="1000">
+      <span class="badge-phone">-7%</span>
+     <a href=""> <img src="Images/samung galaxy a07.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Samung galaxy a07</p>
+        <p class="price">₦137,421 <span> ₦ 145,495</span></p>
+      </div>
+    </div>
+       <div class="cardphone" data-aos="fade-right" data-aos-delay="1100">
+      <span class="badge-phone">-4%</span>
+     <a href=""> <img src="Images/tecno phantom vflip 2.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">tecno phantom vflip 2</p>
+        <p class="price">₦1,043,000<span> ₦1,091,000</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Appliances <i class="fa-solid fa-blender"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products">
+
+       <div class="card" data-aos="fade-left" data-aos-delay="200">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/Binatone iron.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/blender.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/chestfreezer.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/hisense washing machine.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/standing gas.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/tablegas.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/standing fan.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="900">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/hisense washing machine.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Television and Audio <i class="fa-solid fa-tv"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products">
+
+       <div class="card"  data-aos="fade-right" data-aos-delay="200">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/1 (50).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card"  data-aos="fade-right" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (49).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (48).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (47).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (56).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (46).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (54).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="900">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (45).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="1000">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (55).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="1100">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (44).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="1200">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (57).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="1300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (43).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card"  data-aos="fade-right" data-aos-delay="1400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (51).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Men's Fashion Deals <i class="fa-solid fa-user-tie"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+
+       <div class="card" data-aos="fade-left" data-aos-delay="200">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/hoodie.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/vip snickers.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/wallet.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/watch.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/whiteand black shirt.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/snikers.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/hoodietrouser.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="900">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/coolwatch.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="1000">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/cool bracelet.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="1100">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/boxers.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Ladies Corner <i class="fa-solid fa-person-dress"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+
+       <div class="card" data-aos="fade-right" data-aos-delay="200">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/animal color gown.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (59).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (62).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (65).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (60).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (63).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (66).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="900">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (67).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="1000">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (64).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="1100">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (61).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="1200">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/1 (58).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Beauty Deals<i class="fa-solid fa-person-dress"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+
+       <div class="card" data-aos="fade-left" data-aos-delay="200">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/chacoaltoothpaste.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/closeup.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/eye lash.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/gel.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/hair spray.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/hot comb.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/nivea do shakara.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="900">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/oil.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="1000">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/pigment.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="1100">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/sunscreen.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Computing Deals <i class="fa-solid fa-laptop"></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+
+       <div class="card" data-aos="fade-right" data-aos-delay="200">
+      <span class="badge">-26%</span>
+      <a href=""><img src="Images/hp pro book.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Universal Car Sit Protector</p>
+        <p class="price">₦ 35,520 <span>₦48,159</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-right" data-aos-delay="300">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/sandisk.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="400">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/laptop stand.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="500">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/laptop bag.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="600">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/hp 840.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="700">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/delllaptop.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-right" data-aos-delay="800">
+      <span class="badge">-54%</span>
+     <a href=""> <img src="Images/asus.jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Car Cell phone Holder</p>
+        <p class="price">₦ 3,421 <span> ₦ 7,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="shop-section">
+  <div class="shop-header" data-aos="fade-up">
+    <h2> Shop Naija  Bar <i class="fa-solid fa-wine-bottle"></i></i></h2>
+    <a href="#">See All <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <div class="products" >
+
+       <div class="card" data-aos="fade-left" data-aos-delay="200">
+      <!-- <span class="badge">-26%</span> -->
+      <a href=""><img src="Images/1 (79).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name"> Inveroche Gin  Classic</p>
+        <p class="price">₦ 155,520 <span></span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="300">
+      <span class="badge">-24%</span>
+     <a href=""> <img src="Images/1 (78).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Inveroche Gin  Verdant </p>
+        <p class="price">₦ 100,421 <span> ₦ 127,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="400">
+      <span class="badge">-43%</span>
+     <a href=""> <img src="Images/1 (77).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Johnie Walker Blue Label</p>
+        <p class="price">₦ 277,421 <span> ₦ 485,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="500">
+      <span class="badge">-40%</span>
+     <a href=""> <img src="Images/1 (76).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Moet Nectar Imperial rose</p>
+        <p class="price">₦ 86,421 <span> ₦ 144,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="600">
+      <span class="badge">-42%</span>
+     <a href=""> <img src="Images/1 (75).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Moet Rose Imperial</p>
+        <p class="price">₦ 81,421 <span> ₦ 140,495</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="700">
+      <span class="badge">-27%</span>
+     <a href=""> <img src="Images/1 (74).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Luc Belaire Luxe Fantome</p>
+        <p class="price">₦ 46,431<span> ₦ 43,588</span></p>
+      </div>
+    </div>
+       <div class="card" data-aos="fade-left" data-aos-delay="800">
+      <span class="badge">-42%</span>
+     <a href=""> <img src="Images/1 (73).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Moet And Chandon Champagne</p>
+        <p class="price">₦ 123,421 <span> ₦ 150,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="900">
+      <span class="badge">-53%</span>
+     <a href=""> <img src="Images/1 (72).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">D'USSE XO Cognac 75cl</p>
+        <p class="price">₦ 168,421 <span> ₦ 353,495</span></p>
+      </div>
+    </div>
+
+       <div class="card" data-aos="fade-left" data-aos-delay="1000">
+      <span class="badge">-14%</span>
+     <a href=""> <img src="Images/1 (71).jpg" alt=""></a>
+      <div class="card-body">
+        <p class="name">Veauve Clique Soul Champagne</p>
+        <p class="price">₦ 177,421 <span> ₦ 200,495</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+  <section class="newsletter">
+    <div class="newsletter-left">
+        <h2 class="footer-h2">Sh<i class="fa-solid fa-star" id="star"></i>p Naija</h2>
+        <div class="new">
+      <h3>NEW TO SHOP NAIJA?</h3>
+      <p>Subscribe to our newsletter to get updates on our latest offers!</p>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter E-mail Address" />
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <label class="terms">
+        <input type="checkbox" />
+        I agree to Shop Naija’s Privacy and Cookie Policy.
+        You can unsubscribe from newsletters at any time.
+        <span class="legal">I accept the Legal Terms</span>
+      </label>
+      </div>
+    </div>
+
+    <div class="newsletter-right">
+      
+      <h3>DOWNLOAD SHOP NAIJA FREE APP</h3>
+      <p>Get access to exclusive offers!</p>
+      <div class="app-buttons">
+        <span class="app-btn">App Store</span>
+        <span class="app-btn">Google Play</span>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="footer">
+    <div class="footer-column">
+      <h4>NEED HELP?</h4>
+      <ul>
+        <li>Chat with us</li>
+        <li>Help Center</li>
+        <li>Contact Us</li>
+      </ul>
+
+      <h4>USEFUL LINKS</h4>
+      <ul>
+        <li>Service Center</li>
+        <li>How to shop on Shop Naija?</li>
+        <li>Delivery options and timelines</li>
+        <li>How to return a product?</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>ABOUT SHOP NAIJA</h4>
+      <ul>
+        <li>About us</li>
+        <li>Careers</li>
+        <li>Corporate Website</li>
+        <li>Terms and Conditions</li>
+        <li>Privacy Notice</li>
+        <li>Cookie Notice</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>MAKE MONEY WITH SHOP NAIJA</h4>
+      <ul>
+        <li>Sell on Shop Naija</li>
+        <li>Vendor Hub</li>
+        <li>Become a Sales Consultant</li>
+      </ul>
+    </div>
+<!-- 
+    <div class="footer-column">
+      <h4>SHOP NAIJA INTERNATIONAL</h4>
+      <ul>
+        <li>Nigeria</li>
+        <li>Ghana</li>
+        <li>Kenya</li>
+        <li>Uganda</li>
+        <li>Morocco</li>
+      </ul>
+    </div> -->
+  </footer>
+
+</body>
+</html>
+
+
+<!-- <span class="chervron-up" id="totop"><i class="fa-solid fa-chevron-up"></i></span> -->
+  <script src="Javascript/script.js"></script>
+
+</body>
+</html>
